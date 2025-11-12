@@ -1,26 +1,44 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --orbit-dark: #000000; /* Deep space blue */
+  --orbit-accent: #00faff; /* Quantum teal */
+  --orbit-light: #f8f9fb; /* Soft white background */
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--orbit-light);
+  color: var(--orbit-dark);
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+/* Optional utility classes */
+.bg-orbit-dark {
+  background-color: var(--orbit-dark);
+}
+.bg-orbit-accent {
+  background-color: var(--orbit-accent);
+}
+.bg-orbit-light {
+  background-color: var(--orbit-light);
+}
+
+.text-orbit-dark {
+  color: var(--orbit-dark);
+}
+.text-orbit-accent {
+  color: var(--orbit-accent);
+}
+.text-orbit-light {
+  color: var(--orbit-light);
+}
+.glass {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background-repeat: no-repeat;
+}
+
+.glow {
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.25);
 }
