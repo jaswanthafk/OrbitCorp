@@ -5,6 +5,12 @@ import Link from "next/link";
 import { useEffect } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+// app/vision/page.js
+export const metadata = {
+  title: "Our Vision | OrbitCorp",
+  description:
+    "OrbitCorp envisions a world where quantum-enhanced AI powers intelligent collaboration between humans and machines.",
+};
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -48,10 +54,10 @@ export default function VisionPage() {
           viewport={{ once: true }}
           className="max-w-3xl text-lg md:text-xl opacity-80 leading-relaxed"
         >
-          At OrbitCorp, our vision transcends technology. We aim to redefine intelligence —
-          crafting systems that don’t just calculate, but understand. We envision a
-          future where AI and quantum computing co-evolve to create a world of intuitive,
-          predictive decision-making.
+          At OrbitCorp, our vision transcends technology. We aim to redefine
+          intelligence — crafting systems that don’t just calculate, but
+          understand. We envision a future where AI and quantum computing
+          co-evolve to create a world of intuitive, predictive decision-making.
         </motion.p>
 
         {/* Buttons */}
@@ -81,7 +87,8 @@ export default function VisionPage() {
       {/* ==== SECTION 2: The Three Pillars ==== */}
       <section className="min-h-screen flex flex-col items-center justify-center py-24 bg-gradient-to-b from-[var(--orbit-dark)] to-[#020202] text-center px-6 md:px-12">
         <h2 className="text-4xl md:text-5xl font-bold mb-16">
-          The <span className="text-[var(--orbit-accent)]">Foundations</span> of Our Vision
+          The <span className="text-[var(--orbit-accent)]">Foundations</span> of
+          Our Vision
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10 max-w-6xl">
           {[
@@ -126,7 +133,8 @@ export default function VisionPage() {
           viewport={{ once: true }}
           className="text-5xl md:text-6xl font-bold mb-8"
         >
-          Building the <span className="text-[var(--orbit-accent)]">Quantum Future</span>
+          Building the{" "}
+          <span className="text-[var(--orbit-accent)]">Quantum Future</span>
         </motion.h2>
 
         <motion.p
@@ -136,9 +144,9 @@ export default function VisionPage() {
           viewport={{ once: true }}
           className="max-w-4xl text-lg md:text-xl opacity-85 leading-relaxed"
         >
-          Our journey isn’t about faster machines — it’s about deeper intelligence. 
-          OrbitCorp is designing systems that learn from emotion, operate with 
-          transparency, and evolve with purpose.
+          Our journey isn’t about faster machines — it’s about deeper
+          intelligence. OrbitCorp is designing systems that learn from emotion,
+          operate with transparency, and evolve with purpose.
           <br />
           <span className="text-[var(--orbit-accent)]">
             The next generation of AI won’t just think — it will feel.
