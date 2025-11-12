@@ -5,12 +5,6 @@ import Link from "next/link";
 import { useEffect } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-// app/vision/page.js
-export const metadata = {
-  title: "Our Vision | OrbitCorp",
-  description:
-    "OrbitCorp envisions a world where quantum-enhanced AI powers intelligent collaboration between humans and machines.",
-};
 
 gsap.registerPlugin(ScrollTrigger);
 
